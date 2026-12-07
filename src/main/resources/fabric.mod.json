@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "realmsofvalor",
+  "version": "1.0.0",
+  "name": "Realms of Valor",
+  "description": "Dungeons, rare weapons, magic and castles.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.realmsofvalor.RealmsOfValorMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
